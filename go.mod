@@ -2,7 +2,7 @@
 
 module k8s.io/kms
 
-go 1.26.0
+go 1.27.0
 
 godebug default=go1.26
 
@@ -17,3 +17,5 @@ require (
 	golang.org/x/text v0.44.0 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261202194610-22e8acf14972 // indirect
 )
+
+replace k8s.io/apimachinery => k8s.io/apimachinery v0.0.0-20261209032303-7745b5fdebc7
